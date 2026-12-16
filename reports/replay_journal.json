@@ -1,0 +1,54 @@
+[
+  {
+    "action": "start_shadow",
+    "active": "v1",
+    "candidate": "v2",
+    "prediction_day": 84
+  },
+  {
+    "action": "start_canary",
+    "candidate_errors": 0,
+    "candidate_n": 384,
+    "candidate_p95_ms_simulated": 8.95,
+    "phase_after_window": "canary",
+    "prediction_day": 84,
+    "shadow_max_absolute_hours_diff": 1.4210854715202004e-14,
+    "stable": "v1"
+  },
+  {
+    "action": "investigate_input_shift",
+    "action_detail": "keep_routes_and_check_data",
+    "contract_errors": 0,
+    "distance_psi": 2.1883643186153394,
+    "n": 384,
+    "prediction_day": 89
+  },
+  {
+    "action": "wait_error_confirmation",
+    "candidate_errors": 91,
+    "candidate_n": 91,
+    "candidate_p95_ms_simulated": 8.952,
+    "phase_after_window": "canary",
+    "prediction_day": 95,
+    "shadow_max_absolute_hours_diff": null,
+    "stable": "v1"
+  },
+  {
+    "action": "rollback_errors",
+    "candidate_errors": 70,
+    "candidate_n": 70,
+    "candidate_p95_ms_simulated": 8.964,
+    "phase_after_window": "rolled_back",
+    "prediction_day": 96,
+    "shadow_max_absolute_hours_diff": null,
+    "stable": "v1"
+  },
+  {
+    "action": "confirm_recovery",
+    "active": "v1",
+    "data_schema": "warehouse/ratio-v1",
+    "errors": 0,
+    "n": 384,
+    "prediction_day": 97
+  }
+]

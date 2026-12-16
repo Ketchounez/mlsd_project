@@ -1,0 +1,11 @@
+{
+  "code_sha256": "8b5ace5a9f211f62514dca757b64ca6ba5e58b78a07f74898bfc8b3c3bedfc29",
+  "config_sha256": "98a70e6261e3eaffdaba8a8ded772602bd4d2709692cd7d1a89449234df0df83",
+  "data_sha256": {
+    "orders.csv": "3dceddc71eeaab91e186a5d2a4b36607dd36109a6182044e5825179a2d1f1cfd",
+    "warehouse_events.csv": "a48559cc2261fc4f58d7ca978bc5b7d8a24a676df57517afeeb1201904bbcd5a"
+  },
+  "orders": 49152,
+  "seed": 2026,
+  "warehouse_events": 49156
+}

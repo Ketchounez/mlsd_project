@@ -1,0 +1,28 @@
+{
+  "bias": 43.65454752734375,
+  "fill": 0.545,
+  "kind": "linear",
+  "terms": [
+    {
+      "field": "distance_km",
+      "knot": null,
+      "mean": 503.72334244791665,
+      "scale": 288.74794662114846,
+      "weight": 11.49553051534577
+    },
+    {
+      "field": "warehouse_load",
+      "knot": null,
+      "mean": 0.5473848697916667,
+      "scale": 0.2214372895679067,
+      "weight": 3.6090433240003534
+    },
+    {
+      "field": "rain",
+      "knot": null,
+      "mean": 0.2859375,
+      "scale": 0.45185976374728254,
+      "weight": 2.739464675727441
+    }
+  ]
+}

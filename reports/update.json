@@ -1,0 +1,162 @@
+{
+  "active": {
+    "interval_coverage": 0.8909970238095238,
+    "interval_width_hours": 11.009176163561193,
+    "mae_hours": 2.735437633436181,
+    "mean_shortfall_hours": 1.473201270822662,
+    "n": 2688,
+    "underestimate_share": 0.5189732142857143
+  },
+  "active_after_local_gate": "v1",
+  "active_before": "v1",
+  "candidate": "v3",
+  "checks": {
+    "coverage": true,
+    "export_parity": true,
+    "mae_vs_active": true,
+    "mae_vs_median": true,
+    "service_sla": true,
+    "underestimate": true,
+    "width": false
+  },
+  "decision": "keep_active",
+  "export_parity_hours": 2.842170943040401e-14,
+  "load_test": {
+    "artifact_bytes": {
+      "manifest.json": 1764,
+      "model.json": 157
+    },
+    "model_raw": [
+      {
+        "calls": 4096,
+        "elapsed_ns": 539667
+      },
+      {
+        "calls": 4096,
+        "elapsed_ns": 543042
+      },
+      {
+        "calls": 4096,
+        "elapsed_ns": 538833
+      },
+      {
+        "calls": 4096,
+        "elapsed_ns": 535541
+      },
+      {
+        "calls": 4096,
+        "elapsed_ns": 555084
+      }
+    ],
+    "model_us_per_call_p50": 0.131754638671875,
+    "rounds": [
+      {
+        "degraded": 0,
+        "elapsed_s": 4.951612,
+        "errors": 0,
+        "http_p50_ms": 0.65717,
+        "http_p95_ms": 0.87492,
+        "n": 100,
+        "ok": 100,
+        "ok_rps": 20.195,
+        "p50_ms": 10.66875,
+        "p95_ms": 10.96496,
+        "phase": "sla",
+        "round": 1,
+        "stable": true,
+        "target_rps": 20
+      },
+      {
+        "degraded": 0,
+        "elapsed_s": 4.961042,
+        "errors": 0,
+        "http_p50_ms": 0.61621,
+        "http_p95_ms": 0.86379,
+        "n": 100,
+        "ok": 100,
+        "ok_rps": 20.157,
+        "p50_ms": 10.62667,
+        "p95_ms": 10.97612,
+        "phase": "sla",
+        "round": 2,
+        "stable": true,
+        "target_rps": 20
+      }
+    ],
+    "rss_after_peak_bytes": 50348032,
+    "rss_before_bytes": 26050560,
+    "rss_loaded_peak_bytes": 48250880,
+    "rss_source_peak_bytes": 48250880,
+    "sla_pooled": {
+      "degraded": 0,
+      "elapsed_s": 9.912654,
+      "errors": 0,
+      "http_p50_ms": 0.62525,
+      "http_p95_ms": 0.87492,
+      "n": 200,
+      "ok": 200,
+      "ok_rps": 20.176,
+      "p50_ms": 10.64425,
+      "p95_ms": 10.97612,
+      "stable": true,
+      "target_rps": 20
+    },
+    "transport": "HTTP/1.1 over Unix socket pairs"
+  },
+  "median": {
+    "interval_coverage": 0.8932291666666666,
+    "interval_width_hours": 28.019225000000006,
+    "mae_hours": 7.116035868675596,
+    "mean_shortfall_hours": 3.555439916852681,
+    "n": 2688,
+    "underestimate_share": 0.49888392857142855
+  },
+  "periods": {
+    "calibration": {
+      "as_of_sec": 11059200,
+      "end_day_exclusive": 102,
+      "excluded_until_cohort_closes": 0,
+      "first_used_day": 98,
+      "label_not_arrived": 0,
+      "last_used_day": 101,
+      "missing_as_of_load": 0,
+      "rows": 1536,
+      "start_day": 98,
+      "used": 1536
+    },
+    "gate": {
+      "as_of_sec": 11059200,
+      "end_day_exclusive": 117,
+      "excluded_until_cohort_closes": 0,
+      "first_used_day": 110,
+      "label_not_arrived": 0,
+      "last_used_day": 116,
+      "missing_as_of_load": 0,
+      "rows": 2688,
+      "start_day": 110,
+      "used": 2688
+    },
+    "train": {
+      "as_of_sec": 11059200,
+      "end_day_exclusive": 98,
+      "excluded_until_cohort_closes": 0,
+      "first_used_day": 89,
+      "label_not_arrived": 0,
+      "last_used_day": 97,
+      "missing_as_of_load": 0,
+      "rows": 3456,
+      "start_day": 89,
+      "used": 3456
+    }
+  },
+  "previous_bundle": "artifacts/v1",
+  "proposed": {
+    "interval_coverage": 0.9140625,
+    "interval_width_hours": 11.796749845163262,
+    "mae_hours": 2.733824987264453,
+    "mean_shortfall_hours": 1.445966816600967,
+    "n": 2688,
+    "underestimate_share": 0.5137648809523809
+  },
+  "rollback_verified_in_replay": true
+}

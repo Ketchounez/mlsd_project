@@ -1,0 +1,153 @@
+{
+  "interval_radius_hours": {
+    "linear": 5.5045880817805966,
+    "median": 20.605515999999998,
+    "spline": 5.4952977841044515
+  },
+  "mae_gain_ci95_hours": {
+    "blocks": 20,
+    "definition": "MAE median minus MAE selected, in hours",
+    "high": 8.105107372532695,
+    "low": 7.76707183935053,
+    "repeats": 2000,
+    "unit": "prediction_day"
+  },
+  "periods": {
+    "calibration": {
+      "as_of_sec": 4838400,
+      "end_day_exclusive": 56,
+      "excluded_until_cohort_closes": 3072,
+      "first_used_day": 42,
+      "label_not_arrived": 697,
+      "last_used_day": 47,
+      "missing_as_of_load": 0,
+      "rows": 5376,
+      "start_day": 42,
+      "used": 2304
+    },
+    "selection": {
+      "as_of_sec": 3628800,
+      "end_day_exclusive": 42,
+      "excluded_until_cohort_closes": 3072,
+      "first_used_day": 28,
+      "label_not_arrived": 701,
+      "last_used_day": 33,
+      "missing_as_of_load": 0,
+      "rows": 5376,
+      "start_day": 28,
+      "used": 2304
+    },
+    "test": {
+      "as_of_sec": 7257600,
+      "end_day_exclusive": 84,
+      "excluded_until_cohort_closes": 3072,
+      "first_used_day": 56,
+      "label_not_arrived": 702,
+      "last_used_day": 75,
+      "missing_as_of_load": 0,
+      "rows": 10752,
+      "start_day": 56,
+      "used": 7680
+    },
+    "train": {
+      "as_of_sec": 2419200,
+      "end_day_exclusive": 28,
+      "excluded_until_cohort_closes": 3072,
+      "first_used_day": 0,
+      "label_not_arrived": 696,
+      "last_used_day": 19,
+      "missing_as_of_load": 2,
+      "rows": 10752,
+      "start_day": 0,
+      "used": 7680
+    }
+  },
+  "selected": "linear",
+  "selection_mae_hours": {
+    "linear": 2.7166854394667554,
+    "median": 10.853873135416666,
+    "spline": 2.7144191429278024
+  },
+  "slices": {
+    "asof_load_ge_0.8": {
+      "median": {
+        "interval_coverage": 0.8954849498327759,
+        "interval_width_hours": 41.21103199999999,
+        "mae_hours": 10.688984082775919,
+        "mean_shortfall_hours": 7.664430806020067,
+        "n": 1196,
+        "underestimate_share": 0.6346153846153846
+      },
+      "selected": {
+        "interval_coverage": 0.8812709030100334,
+        "interval_width_hours": 11.009176163561193,
+        "mae_hours": 2.771478723710583,
+        "mean_shortfall_hours": 1.2769272133499299,
+        "n": 1196,
+        "underestimate_share": 0.4908026755852843
+      }
+    },
+    "distance_ge_800": {
+      "median": {
+        "interval_coverage": 0.7789269553975436,
+        "interval_width_hours": 41.21103199999999,
+        "mae_hours": 15.706024826761475,
+        "mean_shortfall_hours": 15.705547059469941,
+        "n": 1547,
+        "underestimate_share": 0.9987071751777634
+      },
+      "selected": {
+        "interval_coverage": 0.8952811893988365,
+        "interval_width_hours": 11.009176163561193,
+        "mae_hours": 2.744030076517075,
+        "mean_shortfall_hours": 1.4749015596078319,
+        "n": 1547,
+        "underestimate_share": 0.5404007756948933
+      }
+    },
+    "rain": {
+      "median": {
+        "interval_coverage": 0.8813942960615663,
+        "interval_width_hours": 41.21103199999999,
+        "mae_hours": 10.924400160253509,
+        "mean_shortfall_hours": 7.621012755092802,
+        "n": 2209,
+        "underestimate_share": 0.612494341330919
+      },
+      "selected": {
+        "interval_coverage": 0.8958804889090086,
+        "interval_width_hours": 11.009176163561193,
+        "mae_hours": 2.6759822449810007,
+        "mean_shortfall_hours": 1.4266493841731973,
+        "n": 2209,
+        "underestimate_share": 0.5160706201901313
+      }
+    }
+  },
+  "test": {
+    "linear": {
+      "interval_coverage": 0.891015625,
+      "interval_width_hours": 11.009176163561193,
+      "mae_hours": 2.7314697497784306,
+      "mean_shortfall_hours": 1.4452209314830953,
+      "n": 7680,
+      "underestimate_share": 0.5196614583333333
+    },
+    "median": {
+      "interval_coverage": 0.9013020833333333,
+      "interval_width_hours": 41.211031999999996,
+      "mae_hours": 10.6678336984375,
+      "mean_shortfall_hours": 5.371358647786459,
+      "n": 7680,
+      "underestimate_share": 0.5084635416666666
+    },
+    "spline": {
+      "interval_coverage": 0.8928385416666667,
+      "interval_width_hours": 10.990595568208903,
+      "mae_hours": 2.721386960371691,
+      "mean_shortfall_hours": 1.4384495380054483,
+      "n": 7680,
+      "underestimate_share": 0.519140625
+    }
+  }
+}

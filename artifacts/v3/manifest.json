@@ -1,0 +1,65 @@
+{
+  "bounds": [
+    1,
+    168
+  ],
+  "code_sha256": "8b5ace5a9f211f62514dca757b64ca6ba5e58b78a07f74898bfc8b3c3bedfc29",
+  "config_sha256": "98a70e6261e3eaffdaba8a8ded772602bd4d2709692cd7d1a89449234df0df83",
+  "data_schema": "warehouse/basis-points-v2",
+  "data_sha256": {
+    "orders.csv": "3dceddc71eeaab91e186a5d2a4b36607dd36109a6182044e5825179a2d1f1cfd",
+    "warehouse_events.csv": "a48559cc2261fc4f58d7ca978bc5b7d8a24a676df57517afeeb1201904bbcd5a"
+  },
+  "feature_order": [
+    "distance_km",
+    "warehouse_load",
+    "rain"
+  ],
+  "fit_periods": {
+    "calibration": {
+      "as_of_sec": 11059200,
+      "end_day_exclusive": 102,
+      "excluded_until_cohort_closes": 0,
+      "first_used_day": 98,
+      "label_not_arrived": 0,
+      "last_used_day": 101,
+      "missing_as_of_load": 0,
+      "rows": 1536,
+      "start_day": 98,
+      "used": 1536
+    },
+    "gate": {
+      "as_of_sec": 11059200,
+      "end_day_exclusive": 117,
+      "excluded_until_cohort_closes": 0,
+      "first_used_day": 110,
+      "label_not_arrived": 0,
+      "last_used_day": 116,
+      "missing_as_of_load": 0,
+      "rows": 2688,
+      "start_day": 110,
+      "used": 2688
+    },
+    "train": {
+      "as_of_sec": 11059200,
+      "end_day_exclusive": 98,
+      "excluded_until_cohort_closes": 0,
+      "first_used_day": 89,
+      "label_not_arrived": 0,
+      "last_used_day": 97,
+      "missing_as_of_load": 0,
+      "rows": 3456,
+      "start_day": 89,
+      "used": 3456
+    }
+  },
+  "input_schema": "order/1",
+  "interval_radius": 5.898374922581631,
+  "kind": "linear",
+  "model_schema": "delivery/1",
+  "previous_version": "v1",
+  "runtime": "compiled",
+  "seed": 2026,
+  "sha256": "9b1477cfabb4a64dcf972c4cd53775deabb2393dcbd608e70943ad0e7248c604",
+  "version": "v3"
+}

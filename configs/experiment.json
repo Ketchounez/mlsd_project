@@ -1,0 +1,124 @@
+{
+  "seed": 2026,
+  "orders_per_day": 384,
+  "warehouses": [
+    "north",
+    "south",
+    "east",
+    "west"
+  ],
+  "hours": {
+    "intercept": 12,
+    "distance": 0.04,
+    "load": 18,
+    "rain": 6,
+    "noise_sd": 3,
+    "minimum": 1,
+    "maximum": 168
+  },
+  "source": {
+    "distance_km": [
+      0,
+      1000
+    ],
+    "load_ratio": [
+      0,
+      1
+    ],
+    "rain_rate": 0.28,
+    "load_refresh_min": 15,
+    "load_delay_max_min": 22,
+    "prediction_features_wait_ms": 20,
+    "label_ingest_max_min": 60
+  },
+  "cohort_wait_hours": 169,
+  "periods": {
+    "train": [
+      0,
+      28
+    ],
+    "selection": [
+      28,
+      42
+    ],
+    "calibration": [
+      42,
+      56
+    ],
+    "test": [
+      56,
+      84
+    ],
+    "replay": [
+      84,
+      128
+    ]
+  },
+  "minimum_mae_gain_hours": 0.02,
+  "interval_coverage": 0.9,
+  "bootstrap_repeats": 2000,
+  "slices": {
+    "long_km": 800,
+    "high_load": 0.8
+  },
+  "sla": {
+    "rps": 20,
+    "p95_ms": 100
+  },
+  "load_test": {
+    "seconds": 5,
+    "repeats": 3,
+    "workers": 24,
+    "warmup": 120,
+    "ramp_rps": [
+      100,
+      300,
+      600,
+      1000,
+      1600,
+      2400,
+      3600,
+      5200,
+      7500,
+      10000
+    ],
+    "ramp_seconds": 2
+  },
+  "replay": {
+    "drift_day": 89,
+    "drift_distance_km": [
+      450,
+      1000
+    ],
+    "drift_rain_rate": 0.52,
+    "incident_day": 95,
+    "incident_windows": 4,
+    "shadow_days": 1,
+    "canary_percent": 20,
+    "min_canary_requests": 50,
+    "error_limit": 0.01,
+    "bad_windows_to_rollback": 2,
+    "drift_psi": 0.2,
+    "healthy_windows_for_promotion": 14,
+    "min_drift_requests": 200
+  },
+  "update": {
+    "train": [
+      89,
+      98
+    ],
+    "calibration": [
+      98,
+      102
+    ],
+    "gate": [
+      110,
+      117
+    ],
+    "as_of_day": 128,
+    "mae_regression_max_hours": 0.05,
+    "underestimate_regression_max_hours": 0.15,
+    "coverage_min": 0.87,
+    "interval_width_regression_max_hours": 0.4
+  }
+}
